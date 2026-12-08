@@ -1,7 +1,5 @@
 # XingChen-UniFE Supplementary Evaluation
 
-ICASSP 2027 · Paper 7697
-
 [Updated results](#updated-results) · [Additional experiments](#additional-experiments) · [Experimental details](#experimental-details)
 
 ## Updated results
